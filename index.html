@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hachu for H2H Event Page</title>
+    <link rel="icon" type="image/x-icon" href="img/logoH2H.png">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <!-- HEADER WEB -->
@@ -27,7 +29,7 @@
         <p>Nobar Album Lemon Tang Hearts2Hearts bersama Hachu se-Solo Raya. Event ini diadakan sebagai bentuk dukungan Hachu
             kepada Jiwoo dkk untuk album Lemon Tang. Kalau kamu H2H sejati, ayo segera bergabung di event ini.
             Temukan dan berkoneksi dengan Hachu lainnya, bernyayi bersama, dan meet dengan Special Guest kami.
-            Let's Support our H2H2!
+            Let's Support our H2H!
         </p>
     </section>
 
@@ -79,7 +81,7 @@
 
     </section>
     <!-- SECTION SPECIAL GUEST -->
-    <section id="#special-guest">
+    <section id="special-guest">
         <h2>Meet the Special Guest</h2>
         <ul>
             <li><strong>Sandy Kristian Waluyo: </strong> NUS Student and KPopers</li>
@@ -88,17 +90,20 @@
     </section>
 
     <!-- SECTION CONTACT -->
-     <section id="#contact">
+     <section id="contact">
         <h2>Contact Us</h2>
-        <form>
+        <form action="https://formsubmit.co/arrgum7@gmail.com" method="POST">
             <label for="name">Name:</label><br>
-            <input type="text" id="name" name="name"><br><br>
-            <label for="email">Email</label><br>
-            <input type="email" id="email" name="email"><br><br>
-            <label for="messege">Message</label><br>
-            <textarea id="messege" name="messege" rows="5"></textarea><br><br>
+            <input type="text" id="name" name="name" placeholder="contoh: Kim Ju-eun" required><br><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="contoh: hachu@mail.com" required><br><br>
+            <label for="message">Messege:</label><br>
+            <textarea id="message" name="message" rows="5" placeholder="contoh: kak diskon buat tiket banyak ndak..." required></textarea><br><br>
             <button type="submit">Send</button>
         </form>
      </section>
+     <footer>
+        <p>Created by Hearts2HeartsFans@2027</p>
+     </footer>
 </body>
 </html>
