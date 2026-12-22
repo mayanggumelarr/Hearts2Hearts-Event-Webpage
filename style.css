@@ -107,13 +107,14 @@ form {
 }
 
 form label {
+    place-items: center;
     display: block;
     font-weight: 600;
 }
 
 form input, textarea {
     background-color: #edf3ff;
-    width: 100%;
+    width: 98%;
     padding: 10px;
     margin-bottom: 10px;
     border: 1px solid #5996FF;
@@ -129,7 +130,9 @@ form input:focus, form textarea:focus {
 }
 
 form button {
-    width: 104%;
+    display: block;
+    width: 101%;
+    margin: 16px auto;
     background-color: #F4CEFF;
     border-color: #df6dff;
     font-size: 1rem;
@@ -141,7 +144,6 @@ form button {
 }
 
 form button:hover {
-    transform: translate(-3px, -3px);
     box-shadow: 0 0 30px rgb(244, 206, 255, 0.8);
 }
 
