@@ -8,7 +8,6 @@ body {
 
 /* HEADER */
 header {
-    /* background-color: #5996FF; */
     background: linear-gradient(90deg, #1B4EF5, #5996FF, #F4CEFF);
     color: white;
     padding: 25px 25px;
@@ -28,6 +27,8 @@ header p {
 /* NAVBAR */
 nav {
     background-color: #1B4EF5;
+    position: relative;
+    overflow: visible;
     padding: 10px;
     color: white;
     text-align: center;
@@ -42,6 +43,14 @@ nav a {
 
 nav a:hover {
     color: #F4CEFF;
+}
+
+.h2h-peek-img {
+    position: absolute;
+    width: 190px;
+    bottom: 90%;
+    right: 20px;
+    pointer-events: none;
 }
 
 /* SECTION */
@@ -103,20 +112,20 @@ ul {
 /* FORM */
 form {
     max-width: 90%;
-    margin: 25px auto;
+    margin: 20px auto;
 }
 
 form label {
-    place-items: center;
     display: block;
     font-weight: 600;
+    margin-bottom: -10px;
 }
 
 form input, textarea {
     background-color: #edf3ff;
     width: 98%;
     padding: 10px;
-    margin-bottom: 10px;
+    margin-bottom: 1px;
     border: 1px solid #5996FF;
     border-radius: 10px;
     font-size: 1rem;
@@ -154,8 +163,17 @@ form button:active {
 
 /* FOOTER */
 footer {
+    position: relative;
     color: white;
     background-color: #1B4EF5;
     padding: 60px;
     text-align: center;
+}
+
+.sandy-peek-img {
+    position: absolute;
+    width: 180px;
+    bottom: 95%;
+    left: 150px;
+    pointer-events: none;
 }
