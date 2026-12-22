@@ -195,11 +195,19 @@ footer {
     }
 
     .h2h-peek-img {
-    display: none;
+        display: none;
     }
 
     .sandy-peek-img{
-    display: none;
+        display: none;
     }
 
+}
+
+@media only screen and (max-width: 800px) {
+    section {
+        margin: 30px auto;
+        margin-bottom: 20px;
+        border-radius: 0%;
+    }
 }
