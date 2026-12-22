@@ -177,3 +177,29 @@ footer {
     left: 150px;
     pointer-events: none;
 }
+
+/* Media Query */
+@media only screen and (max-width: 1032px) {
+
+    nav {
+        height: 25px;
+    }
+
+    nav a {
+        display: none;
+    }
+
+    section {
+        margin: 30px auto;
+        margin-bottom: 20px;
+    }
+
+    .h2h-peek-img {
+    display: none;
+    }
+
+    .sandy-peek-img{
+    display: none;
+    }
+
+}
